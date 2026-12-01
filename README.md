@@ -312,11 +312,7 @@ https://doi.org/10.1186/s40537-019-0197-0
 
 https://jmlr.org/papers/v15/srivastava14a.html
 
-[6] P. Bansal, "Intel Image Classification," Kaggle.
 
-https://www.kaggle.com/datasets/puneet6060/intel-image-classification
-
-[7] D. P. Kingma and J. Ba, "Adam: A method for stochastic optimization," International Conference on Learning Representations, 2015.
 
 https://arxiv.org/abs/1412.6980
 
